@@ -15,8 +15,8 @@ menuButton.addEventListener("click", function () {
 const galleryImage = document.getElementById("gallery-image");
 if (galleryImage !== null) {
     const photos = [
-        "images/purecare15-closed-transparent.webp",
-        "images/purecare15-15-stages-inside.webp"
+        "purecare15-closed-transparent.webp",
+        "purecare15-15-stages-inside.webp"
     ];
     const captions = ["Exterior view", "Internal filtration view"];
     const descriptions = [

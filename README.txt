@@ -1,3 +1,5 @@
+DEPLOYMENT IMAGE FIX: All HTML, CSS, JavaScript and image files must be at the repository root. This package uses flat image paths to match the existing GitHub repository.
+
 DR. WATER | IIM BANGALORE WEB DEVELOPMENT FINAL PROJECT
 ======================================================
 Academic website. Owner consent obtained. No commercial orders or payments.
@@ -22,8 +24,7 @@ dr-water-academic/
 
 PREVIEW
 -------
-Extract the ZIP. Open index.html in your browser. Keep the images folder next
- to the HTML files. Use the navigation bar to visit each page. Google Fonts
+Extract the ZIP. Open index.html in your browser. Keep the three image files next to the HTML files. Use the navigation bar to visit each page. Google Fonts
 requires internet access; Arial is the fallback.
 
 GOOGLE FORMS: CONNECTED, LIVE TEST REQUIRED
@@ -57,7 +58,7 @@ GITHUB PAGES
    custom domain. Do not change the official business website or its DNS.
 3. From the repository Code tab choose Add file > Upload files (or the
    uploading an existing file link in a new empty repository). Upload the
-   CONTENTS of the extracted project folder, including the images directory.
+   CONTENTS of the extracted project folder, including the three image files.
    index.html must be at the repository root. Do not upload the ZIP itself.
    Commit the files to main.
 4. Settings > Pages > Build and deployment > Source: Deploy from a branch.
